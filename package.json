@@ -1,0 +1,43 @@
+{
+  "name": "hopp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/main.js",
+  "scripts": {
+    "startdev": "concurrently -k \"tsc --watch\" \"node --watch dist/main.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/argon2": "^0.14.1",
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^5.0.6",
+    "@types/file-type": "^10.6.0",
+    "@types/firebase": "^2.4.32",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "concurrently": "^10.0.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "argon2": "^0.45.2",
+    "bcrypt": "^6.0.0",
+    "cloudinary": "^2.11.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "file-type": "^22.3.0",
+    "firebase-admin": "^14.7.0",
+    "google-auth-library": "^11.4.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.4",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.6",
+    "redis": "^6.4.0",
+    "zod": "^4.6.7"
+  }
+}
